@@ -1,0 +1,6 @@
+order_id,payment_sequential,payment_value
+O101,1,500
+O102,1,-200
+O103,1,abc
+,1,700
+O105,1,1000

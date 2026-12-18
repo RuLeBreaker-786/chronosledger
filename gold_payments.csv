@@ -1,0 +1,3 @@
+order_id,payment_sequential,payment_type,payment_installments,payment_value
+GOLD001,1,credit_card,1,300
+GOLD001,2,voucher,1,200

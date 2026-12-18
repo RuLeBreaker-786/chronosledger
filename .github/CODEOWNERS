@@ -1,0 +1,23 @@
+# Replace the @handles with your squad's GitHub usernames.
+/scripts/make_batches.py          @member1
+/src/chronos/dispatch.py          @member1
+/lambda_fn/                       @member1
+/infra/terraform/messaging.tf     @member1
+/tests/test_dispatch.py           @member1
+
+/src/chronos/validate.py          @member2
+/src/chronos/config.py            @member2
+/tests/test_validate.py           @member2
+
+/src/chronos/silver.py            @member3
+/src/chronos/storage.py           @member3
+/tests/test_silver.py             @member3
+
+/src/chronos/gold.py              @member4
+/sql/                             @member4
+/tests/test_gold.py               @member4
+
+/infra/terraform/                 @member5
+/src/chronos/obs.py               @member5
+/scripts/aws_demo.py              @member5
+/tests/test_lambda_aws.py         @member5

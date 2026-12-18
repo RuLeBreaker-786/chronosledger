@@ -1,0 +1,11 @@
+data/
+lake/
+__pycache__/
+*.pyc
+.pytest_cache/
+infra/terraform/.terraform/
+infra/terraform/build/
+infra/terraform/*.tfstate*
+infra/terraform/.terraform.lock.hcl
+*.tfvars
+.env

@@ -1,0 +1,2 @@
+order_id,customer_id,order_status,order_purchase_timestamp,order_delivered_customer_date,order_estimated_delivery_date
+GOLD001,GC001,delivered,2099-02-01 10:00:00,2099-02-12 00:00:00,2099-02-10 00:00:00

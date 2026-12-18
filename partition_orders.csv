@@ -1,0 +1,2 @@
+order_id,customer_id,order_status,order_purchase_timestamp
+PART001,C001,delivered,2099-01-12 10:00:00
